@@ -9,7 +9,7 @@ Nous allons traiter les données reçues au format .csv sur le nombre d'habitant
 
 # Traitement des données
 
-Avant tout, notre code se trouve exclusivement dans le fichier `scripts/file.py`, 
+Avant tout, notre code se trouve exclusivement dans le fichier `scripts/file.py`, il peut être exectué à partir de la racine du projet.
 
 ## Étape 1 : Regroupement de chaque ville et de son nombre d'habitants
 Nous commençons par vouloir filtrer les fichiers.csv afin de regrouper uniquement les agglomérations immédiate et totales d'Auxerre, soit : 
